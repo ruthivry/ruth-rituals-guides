@@ -252,6 +252,7 @@ const GUIDES = {
   turmeric:{ name: 'מסכת כורכום יוגורט דבש',   en: 'Golden Mask',     he: 'מסכת כורכום יוגורט דבש',   tint: '#f4e2bd', a: '#d9a441', b: '#f4e2a8' },
   stretch: { name: 'מסכת אפקט המתיחה',        en: 'Lifting Effect',  he: 'מסכת אפקט המתיחה',           tint: '#f1e6dc', a: '#b98a6a', b: '#ead6c4' },
   concealer:{ name: 'מסכת הקונסילר',        en: 'Concealer Mask',  he: 'מסכת הקונסילר',        tint: '#efe4d8', a: '#8a6a52', b: '#e6d5c3' },
+  reset:   { name: 'פילינג קיק וסודה',      en: 'Reset Peel',      he: 'פילינג קיק וסודה',      tint: '#f1e6dc', a: '#9a7358', b: '#e8d6c4' },
   gold:    { name: 'מסכת הזהב',             en: 'Gold Mask',       he: 'מסכת הזהב',             tint: '#f4ead3', a: '#b8913f', b: '#ecdcae' },
   ricecake:{ name: 'קאפקייקס אורז לפנים',      en: 'Rice Cupcakes',   he: 'קאפקייקס אורז לפנים',      tint: '#f3ece0', a: '#b59a6e', b: '#ece0c8' },
 };
@@ -544,6 +545,8 @@ if (FROM_REEL) current = q;
 else {
   // Bio link: no public list of guides. She types the code word from the reel.
   const ALIASES = {
+    pickles: ['מלפפונים', 'מלפפון', 'חמוצים', 'pickles'],
+    reset: ['סודה', 'קיק וסודה', 'פילינג קיק וסודה', 'פילינג סודה', 'soda'],
     mask: ['מסכה', 'מסיכה', 'קפה וכורכום', 'glow mask'],
     turmeric: ['מייקאפ', 'מייק אפ', 'כורכום', 'golden mask'],
     stretch: ['מתיחה', 'מסכת מתיחה', 'מסכת המתיחה', 'אפקט המתיחה', 'lift mask'],
@@ -553,7 +556,6 @@ else {
     ice: ['קרח', 'קרחונית', 'פשתן', 'ice'],
     spa: ['ספא', 'ספא ביתי', 'spa'],
     banana: ['בננה', 'בננה בראד', 'banana'],
-    pickles: ['מלפפונים', 'מלפפון', 'חמוצים', 'pickles'],
     beet: ['סלק', 'גומי סלק', 'beet'],
     hibiscus: ['היביסקוס', 'היבסקוס', 'גומי היביסקוס', 'hibiscus'],
     concealer: ['קונסילר', 'קונסילור', 'מסכת הקונסילר', 'מסכת קונסילר', 'concealer'],
