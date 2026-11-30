@@ -528,7 +528,7 @@ $('form').addEventListener('submit', async e => {
     }
     $('form').hidden = true;
     $('doneBig').textContent = status === 'waitlist' ? "you're on the list." : 'on its way.';
-    $('doneText').textContent = (DONE_MSG[status] || DONE_MSG.sent) + (status === 'waitlist' ? '' : ' נשלח אל: ' + em.email + '. לא הגיע? בדקי בספאם ובקידומי מכירות, ושהמייל נכון.') + (ENDPOINT ? '' : ' (טיוטה: שום דבר לא נשלח באמת)');
+    $('doneText').textContent = (DONE_MSG[status] || DONE_MSG.sent) + (status === 'waitlist' ? '' : ' נשלח אל: ' + em.email + '. לא מוצאת? חפשי RUTH RITUALS ובדקי בקידומי מכירות ובספאם, ושהמייל נכון.') + (ENDPOINT ? '' : ' (טיוטה: שום דבר לא נשלח באמת)');
     $('done').hidden = false;
   } catch (err) {
     $('formMsg').textContent = 'אין חיבור כרגע. נסי שוב בעוד רגע.';
