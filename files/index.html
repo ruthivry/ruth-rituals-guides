@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>הקבצים שלי</title>
+<style>
+  body{margin:0;background:#0d0d0d;color:#f4efe6;font-family:-apple-system,"Segoe UI",Arial,sans-serif}
+  header{padding:28px 18px 8px;text-align:center}
+  h1{font-weight:300;font-size:24px;margin:0;letter-spacing:.5px}
+  .sub{color:#b9a77c;font-size:14px;margin-top:6px}
+  main{padding:8px 14px 40px;max-width:640px;margin:auto}
+  .card{background:#1a1a1a;border:1px solid #2c2a25;border-radius:18px;padding:16px;margin:16px 0}
+  .t{font-size:19px;margin:0 0 4px}
+  .dt{color:#8c8676;font-size:13px;margin-bottom:12px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  button{flex:1 1 140px;font-size:17px;padding:14px 10px;border-radius:14px;border:0;background:#c9a96a;color:#111;font-weight:600}
+  button.sec{background:#2d2b26;color:#f4efe6;border:1px solid #4a463c}
+  button:disabled{opacity:.45}
+  .pages{display:flex;gap:8px;overflow-x:auto;margin-top:12px;padding-bottom:4px}
+  .pages img{height:150px;border-radius:8px;flex:none}
+  .msg{text-align:center;color:#b9a77c;padding:30px 10px;font-size:16px;line-height:1.6}
+  .hint{color:#8c8676;font-size:13px;margin-top:8px}
+</style>
+</head>
+<body>
+<header><h1>הקבצים שלי</h1><div class="sub">לוחצים על כפתור ובוחרים "שמירה"</div></header>
+<main id="list"><div class="msg">טוען...</div></main>
+<script>
+(async () => {
+  const list = document.getElementById('list');
+  const fail = t => list.innerHTML = '<div class="msg">' + t + '</div>';
+  let k = (location.hash.match(/k=([A-Za-z0-9_-]+)/) || [])[1];
+  if (k) { try { localStorage.setItem('rk', k); } catch (e) {} }
+  else { try { k = localStorage.getItem('rk'); } catch (e) {} }
+  if (!k || !crypto.subtle) return fail('צריך לפתוח מהלינק המלא ששלחתי לך');
+  const b = atob(k.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - k.length % 4) % 4));
+  const key = await crypto.subtle.importKey('raw', Uint8Array.from(b, c => c.charCodeAt(0)), 'AES-GCM', false, ['decrypt']);
+  const get = async id => {
+    const r = await fetch('d/' + id + '?v=' + Date.now());
+    if (!r.ok) throw new Error(r.status);
+    const u = new Uint8Array(await r.arrayBuffer());
+    return crypto.subtle.decrypt({name: 'AES-GCM', iv: u.slice(0, 12)}, key, u.slice(12));
+  };
+  let items;
+  try { items = JSON.parse(new TextDecoder().decode(await get('m'))); }
+  catch (e) { return fail('הלינק לא נפתח. בקשי ממני לינק חדש'); }
+  list.innerHTML = '';
+  const save = async files => {
+    if (navigator.canShare && navigator.canShare({files})) {
+      try { await navigator.share({files}); return; }
+      catch (e) { if (e.name === 'AbortError') return; }
+    }
+    for (const f of files) {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(f); a.download = f.name;
+      document.body.appendChild(a); a.click(); a.remove();
+    }
+  };
+  for (const it of items) {
+    const c = document.createElement('div'); c.className = 'card';
+    c.innerHTML = '<div class="t"></div><div class="dt"></div><div class="btns"></div><div class="pages"></div>';
+    c.querySelector('.t').textContent = it.t;
+    c.querySelector('.dt').textContent = it.dt;
+    list.appendChild(c);
+    const btns = c.querySelector('.btns'), pages = c.querySelector('.pages');
+    const mk = (txt, cls) => { const x = document.createElement('button'); x.textContent = 'טוען...'; x.dataset.t = txt; if (cls) x.className = cls; x.disabled = true; btns.appendChild(x); return x; };
+    const bPdf = it.k === 'pdf' ? mk('שמירה בקבצים (PDF)') : null;
+    const bImg = mk(it.k === 'pdf' ? 'שמירה בתמונות' : 'שמירה בתמונות', it.k === 'pdf' ? 'sec' : '');
+    (async () => {
+      try {
+        const main = await get(it.f);
+        let imgs;
+        if (it.k === 'pdf') {
+          const pdf = new File([main], it.n, {type: 'application/pdf'});
+          bPdf.onclick = () => save([pdf]);
+          bPdf.textContent = bPdf.dataset.t; bPdf.disabled = false;
+          imgs = await Promise.all(it.p.map(async (p, i) => new File([await get(p)], it.pn[i], {type: 'image/jpeg'})));
+        } else {
+          imgs = [new File([main], it.n, {type: 'image/jpeg'})];
+        }
+        for (const f of imgs) { const im = document.createElement('img'); im.src = URL.createObjectURL(f); im.alt = f.name; pages.appendChild(im); }
+        bImg.onclick = () => save(imgs);
+        bImg.textContent = bImg.dataset.t + (imgs.length > 1 ? ' (' + imgs.length + ' עמודים)' : ''); bImg.disabled = false;
+      } catch (e) { btns.innerHTML = '<div class="hint">הקובץ לא נטען. רענני את הדף</div>'; }
+    })();
+  }
+})();
+</script>
+</body>
+</html>
