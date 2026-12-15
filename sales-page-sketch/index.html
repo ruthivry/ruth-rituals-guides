@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE RITUAL - סקיצה לנראות</title>
+<style>
+@font-face{font-family:PP;src:url(fonts/heebo-he.woff2);font-weight:100 900;unicode-range:U+0590-05FF,U+20AA,U+FB1D-FB4F}
+@font-face{font-family:PP;src:url(fonts/mont.woff2);font-weight:100 900;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Mont;src:url(fonts/mont.woff2);font-weight:100 900}
+:root{--blur:0px;--dim:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#2a211c}
+body{font-family:PP,sans-serif;font-weight:300;color:#fff;max-width:480px;margin:0 auto;position:relative}
+/* her photo: fixed behind everything, sharp at top, blurs as she scrolls */
+.bg{position:fixed;inset:0;max-width:480px;margin:0 auto;background:url(img/beach8.jpg) center bottom/cover;z-index:-3;filter:blur(28px);transform:scale(1.15)}
+.full{position:fixed;inset:0;max-width:480px;margin:0 auto;background:url(img/beach8.jpg) center top/100% auto no-repeat;z-index:-2;filter:blur(var(--blur));-webkit-mask-image:linear-gradient(180deg,#000 48%,transparent 62%);mask-image:linear-gradient(180deg,#000 48%,transparent 62%)}
+.shade{position:fixed;inset:0;max-width:480px;margin:0 auto;z-index:-1;background:rgba(40,28,22,var(--dim))}
+.t{text-shadow:0 1px 14px rgba(0,0,0,.35)}
+header{text-align:center;padding:26px 0 0}
+.logo{font-family:Mont;font-weight:300;font-size:24px;letter-spacing:.45em;padding-left:.45em}
+.by{font-family:Mont;font-weight:300;font-size:11px;letter-spacing:.35em;margin-top:6px;opacity:.9}
+.hero{background:linear-gradient(180deg,transparent 45%,rgba(30,20,15,.35) 75%,transparent 100%);min-height:88vh;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;padding:0 26px 60px}
+h1{font-weight:300;font-size:28px;line-height:1.45;letter-spacing:.02em}
+.sub{font-size:16px;margin:14px 0 26px;opacity:.95}
+.btn{display:block;margin:0 auto;max-width:330px;text-align:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.75);border-radius:40px;padding:16px 24px;font-size:17px;font-weight:500;color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.hint{font-size:12px;letter-spacing:.3em;margin-top:26px;opacity:.8}
+.glass{margin:0 18px 22px;padding:38px 26px;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.5);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);text-align:center}
+h2{font-weight:300;letter-spacing:.02em;font-size:26px;line-height:1.4;margin-bottom:16px}
+.en{font-family:Mont;letter-spacing:.18em;font-weight:300}
+p{font-size:17px;line-height:1.8}
+p+p{margin-top:12px}
+.line{width:46px;height:1px;background:rgba(255,255,255,.7);margin:20px auto}
+ul{list-style:none;text-align:right}
+li{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.28);font-size:17px;display:flex;justify-content:space-between;gap:12px}
+li:last-child{border:0}
+li .k{font-family:Mont;letter-spacing:.2em;font-size:12px;opacity:.85;white-space:nowrap;padding-top:4px}
+.photo{border-radius:16px;height:300px;background-size:cover;background-position:center;margin:18px 0 4px}
+.marquee{white-space:nowrap;overflow:hidden;font-size:20px;padding:20px 0 34px}
+.marquee span{display:inline-block;padding:0 18px}
+.marquee b{font-family:Mont;font-weight:300;letter-spacing:.22em;font-size:15px}
+.price{font-family:Mont;font-weight:300;font-size:54px;line-height:1.1}
+.old{text-decoration:line-through;opacity:.7}
+.shot{background:rgba(255,255,255,.9);border-radius:14px;height:180px;margin:12px 0;display:grid;place-items:center;color:#9c7c6c;font-size:14px}
+.stars{color:#f4c9c4;letter-spacing:4px;font-size:20px}
+details{text-align:right;border-bottom:1px solid rgba(255,255,255,.28);padding:14px 0}
+summary{font-size:17px;list-style:none}
+.foot{font-size:12px;line-height:1.8;text-align:center;padding:10px 28px 40px;opacity:.9}
+.note{font-size:13px;opacity:.75;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="full"></div><div class="shade"></div>
+
+<header class="t"><div class="logo">THE RITUAL</div><div class="by">BY RUTH IVRY</div></header>
+
+<section class="hero t">
+  <h1>איך לבנות ב-7 ערבים שגרת טיפוח למראה עור זוהר</h1>
+  <div class="sub">20 דקות לעצמך, כל ערב</div>
+  <a class="btn">רות, אני רוצה את שבעת הערבים שלי</a>
+  <div class="hint">גללי למטה</div>
+</section>
+
+<div class="marquee t"><span>הדרך הטבעית שגמלה אותי מהמייקאפ</span><b>THE RITUAL</b><span>הדרך הטבעית שגמלה אותי מהמייקאפ</span></div>
+
+<section class="glass t">
+  <h2>בואי נדבר תכלס על הערב שלך</h2>
+  <p>[הטקסט הקיים מהדף]</p>
+</section>
+
+<section class="glass t">
+  <h2>היי, אני רות</h2>
+  <div class="photo" style="background-image:url(img/p5.jpg)"></div>
+  <p>[הטקסט הקיים מהדף]</p>
+</section>
+
+<section class="glass t">
+  <h2>הייתי מכורה למייקאפ</h2>
+  <p>[הסיפור שלך, מילה במילה מהדף]</p>
+</section>
+
+<section class="glass t">
+  <h2>את לא צריכה עוד מסכה.<br>את צריכה סדר.</h2>
+  <div class="line"></div>
+  <p>[הטקסט הקיים מהדף]</p>
+</section>
+
+<section class="glass t">
+  <h2>אז תכירי את <span class="en">THE RITUAL</span></h2>
+  <div class="photo" style="background-image:url(img/mask.jpg)"></div>
+  <p>[הטקסט הקיים מהדף]</p>
+</section>
+
+<section class="glass t">
+  <h2>ככה נראה השבוע שלך</h2>
+  <ul>
+    <li><span>ערב 1</span><span class="k">NIGHT 1</span></li>
+    <li><span>ערב 2</span><span class="k">NIGHT 2</span></li>
+    <li><span>ערב 3</span><span class="k">NIGHT 3</span></li>
+    <li><span>ערב 4</span><span class="k">NIGHT 4</span></li>
+    <li><span>ערב 5</span><span class="k">NIGHT 5</span></li>
+    <li><span>ערב 6</span><span class="k">NIGHT 6</span></li>
+    <li><span>ערב 7</span><span class="k">NIGHT 7</span></li>
+  </ul>
+  <p class="note">[שם וטקסט של כל ערב - כמו בדף]</p>
+</section>
+
+<section class="glass t">
+  <h2>לא צריך לזכור כלום.<br>הכול מחכה לך בפנים.</h2>
+  <ul>
+    <li><span>10 שיעורים מצולמים</span><span class="k">VIDEO</span></li>
+    <li><span>7 דפי מתכון</span><span class="k">PDF</span></li>
+    <li><span>רשימת קניות</span><span class="k">LIST</span></li>
+    <li><span>טופס בדיקת רגישות</span><span class="k">TEST</span></li>
+    <li><span>יומן מעקב</span><span class="k">TRACKER</span></li>
+    <li><span>סילבוס מלא</span><span class="k">SYLLABUS</span></li>
+  </ul>
+</section>
+
+<section class="glass t">
+  <h2>ויש גם שתי מתנות ממני</h2>
+  <ul>
+    <li><span>THE MORNING TOUCH</span><span class="k">GIFT 1</span></li>
+    <li><span>לימים הקשים של החודש</span><span class="k">GIFT 2</span></li>
+  </ul>
+</section>
+
+<section class="glass t">
+  <h2>אז כמה זה עולה?</h2>
+  <div class="old">297 ₪</div>
+  <div class="price">229 ₪</div>
+  <p>מחיר השקה · תשלום אחד</p>
+  <div class="line"></div>
+  <a class="btn">אני רוצה את הריטואל · 229 ₪</a>
+</section>
+
+<section class="glass t">
+  <h2>הריטואל הזה בשבילך אם</h2>
+  <p>[הרשימה מהדף]</p>
+  <div class="line"></div>
+  <h2>והוא פחות בשבילך אם</h2>
+  <p>[הרשימה מהדף]</p>
+</section>
+
+<section class="glass t">
+  <h2>מה כותבות לי בהודעות</h2>
+  <div class="stars">★★★★★</div>
+  <div class="shot">צילום מסך של הודעה</div>
+  <div class="shot">צילום מסך של הודעה</div>
+</section>
+
+<section class="glass t">
+  <h2>מה שבטח עובר לך עכשיו בראש</h2>
+  <details><summary>[שאלה מהדף] +</summary></details>
+  <details><summary>[שאלה מהדף] +</summary></details>
+  <details><summary>[שאלה מהדף] +</summary></details>
+</section>
+
+<section class="glass t">
+  <h2>ועוד משהו קטן, ממני אלייך</h2>
+  <p>[המכתב שלך מהדף]</p>
+  <div class="line"></div>
+  <a class="btn">רות, אני רוצה את שבעת הערבים שלי</a>
+</section>
+
+<div class="foot t">הריטואל אינו מחליף ייעוץ רפואי או מקצועי. חובה לבצע בדיקת רגישות לפני השימוש.<br>תקנון · מדיניות פרטיות · נגישות</div>
+
+<script>
+// sharp at the top, more blur + slight darkening as she scrolls
+function upd(){const y=scrollY,h=innerHeight;const k=Math.min(1,Math.max(0,(y-h*0.15)/(h*0.7)));
+document.documentElement.style.setProperty('--blur',(k*16).toFixed(1)+'px');
+document.documentElement.style.setProperty('--dim',(k*0.28).toFixed(2));}
+addEventListener('scroll',upd,{passive:true});upd();
+</script>
+</body>
+</html>
