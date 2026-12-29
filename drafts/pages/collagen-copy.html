@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>@font-face{font-family:'Heebo';font-style:normal;font-weight:300 800;font-display:swap;src:url(https://ruth-the-ritual.vercel.app/assets/fonts/heebo-hebrew.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:300 800;font-display:swap;src:url(https://ruth-the-ritual.vercel.app/assets/fonts/heebo-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(https://ruth-the-ritual.vercel.app/assets/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--ink:#2A211C;--ink2:#5B4A40;--cream:#FBF6F1;--blush:#F7E7E4;--rose:#F4C9C4;--wine:#8C2F39;--sans:"Heebo","Montserrat",Arial,sans-serif;--lat:"Montserrat","Heebo",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--cream);-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);text-align:center;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:500px;margin:0 auto;padding-left:22px;padding-right:22px}
+header.wrap{padding-bottom:4px}
+.brand{font-family:var(--lat);font-weight:600;font-size:12px;letter-spacing:.22em;color:var(--ink2);padding:20px 0 0}
+.hook{font-size:16px;font-weight:600;margin:18px auto 6px;display:inline-block;background:var(--blush);border-radius:999px;padding:6px 16px}
+.kicker{font-family:var(--lat);font-weight:700;font-size:14px;letter-spacing:.14em;color:var(--wine);margin-top:10px}
+h1{font-size:31px;line-height:1.2;font-weight:800;margin:8px 0 12px}
+.sub{font-size:18px;color:var(--ink2);margin:0 0 4px}
+.hero-img{width:100%;border-radius:20px;margin:20px 0 0;object-fit:cover}
+.pricebox{background:#fff;border-radius:22px;padding:20px 18px 18px;margin:-30px 8px 0;position:relative;box-shadow:0 12px 32px rgba(42,33,28,.12)}
+.badge{display:inline-block;background:var(--wine);color:#fff;font-weight:700;font-size:15px;border-radius:999px;padding:4px 14px}
+.prices{display:flex;justify-content:center;align-items:baseline;gap:16px;margin:8px 0 2px;direction:rtl}
+.old{font-size:23px;color:#86766D;text-decoration:line-through;text-decoration-thickness:2px}
+.new{font-size:48px;line-height:1.1;font-weight:800}
+.new small,.old small{font-size:.62em;font-weight:700}
+.final .pricebox{margin:6px 0 0}
+.pnote{font-size:15px;color:var(--ink2)}
+.btn{display:block;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:700;font-size:19px;line-height:1.35;border-radius:999px;padding:17px 18px;margin:18px 0 10px;box-shadow:0 8px 20px rgba(42,33,28,.18)}
+.micro{font-size:14px;color:var(--ink2)}
+section{padding:46px 0}
+section.alt{background:var(--blush)}
+h2{font-size:26px;line-height:1.25;font-weight:800;margin:0 0 16px}
+h3{font-size:19px;font-weight:800;margin:22px 0 8px}
+p{font-size:17px;margin:0 0 12px}
+.quote{font-size:21px;font-weight:700;line-height:1.4;margin:22px 0 14px}
+.sig{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:6px}
+.sig img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.sig b{font-size:16px}
+.cards{margin:20px 0 6px}
+.card{background:#fff;border-radius:16px;padding:14px 16px;margin:10px 0}
+.card b{display:block;font-size:17px;line-height:1.4}
+.card span{display:block;font-size:15px;color:var(--ink2);margin-top:2px}
+.peek{margin:20px -10px 6px}
+.peek img{width:100%;border-radius:14px}
+.cap{font-size:14px;color:var(--ink2);margin-top:8px}
+.steps{margin:18px 0 0}
+.step{background:#fff;border-radius:16px;padding:16px;margin:10px 0}
+.step i{font-style:normal;display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--rose);align-items:center;justify-content:center;font-weight:800;font-size:16px;margin-bottom:6px}
+.step b{display:block;font-size:18px}
+.step span{display:block;font-size:15px;color:var(--ink2)}
+.note{background:#fff;border-radius:16px;padding:16px;margin:18px 0 0}
+.note p{font-size:16px;margin:0}
+details{background:#fff;border-radius:14px;margin:10px 0;padding:15px 16px;text-align:right}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:left;font-weight:800;color:var(--wine)}
+.fine{font-size:13px;color:var(--ink2);line-height:1.6;margin:22px 0 0}
+.foot{font-size:13px;color:var(--ink2);padding:22px 0 30px}
+</style>
+</head>
+<body>
+<main>
+<header class="wrap">
+  <p class="brand">RUTH RITUALS · BY RUTH IVRY</p>
+  <p class="hook">פתחתי לך את זה גם בלי הריטואל</p>
+  <p class="kicker">COLLAGEN EDITION</p>
+  <h1>הקולגן שלי מבפנים: 3 צירים, 7 מתוקים מג'לטין ואתגר של 21 ימים</h1>
+  <p class="sub">החצי הפנימי של הריטואל שלי. המסכות מבחוץ, הציר מבפנים.</p>
+  <img class="hero-img" src="https://peorbpptvblmvteekaik.supabase.co/storage/v1/object/public/cms-images/mcp/08ca18b5-fa67-44dc-bb2c-2368ae416159/clean/77495a77-b1db-4049-8b56-6e2f41d59a44-collagen-bump-v2.jpg" width="800" height="1000">
+  <div class="pricebox">
+  <span class="badge">47% הנחה</span>
+  <div class="prices"><span class="new">69&nbsp;<small>₪</small></span><span class="old">129&nbsp;<small>₪</small></span></div>
+  <p class="pnote">עד היום המחיר הזה היה רק לנשים שהוסיפו אותה לריטואל. עכשיו גם לבד.</p>
+  <a class="btn">אני רוצה את מהדורת הקולגן ב-69&nbsp;₪</a>
+  <p class="micro">קוד ההנחה כבר ממולא בעמוד התשלום · תשלום מאובטח · המדריך נפתח מיד אחרי התשלום</p>
+</div>
+</header>
+<section class="wrap">
+  <h2>הציר שליווה אותי בתקופה הכי קשה</h2>
+  <p>במלחמה הקודמת מול איראן תקף אותי וירוס מעיים חריג. כמעט חודשיים לא הצלחתי להכניס לבטן כלום חוץ מאורז, וכל הבדיקות יצאו שליליות.</p>
+  <p>אחרי חיפוש ארוך התחלתי לשתות מרק עצמות. מאז הוא איתי כמעט כל יום.</p>
+  <p>היום אני עובדת משני הכיוונים: מבפנים, מזונות עשירים בקולגן ובוויטמין C. ומבחוץ, מסכות פנים טבעיות כל ערב.</p>
+  <div class="note"><p>זה הסיפור האישי שלי, לא המלצה רפואית. בבעיות עיכול, קודם כל לרופא.</p></div>
+  <p class="quote">"קולגן מבפנים, מסכות מבחוץ."</p>
+  <div class="sig"><img src="https://ruth-the-ritual.vercel.app/assets/img/ruth-morning-v2.webp" width="56" height="56"><b>רות עברי</b></div>
+</section>
+<section class="alt"><div class="wrap">
+  <h2>מה מחכה לך בפנים</h2>
+  <figure class="peek"><img src="https://peorbpptvblmvteekaik.supabase.co/storage/v1/object/public/cms-images/mcp/08ca18b5-fa67-44dc-bb2c-2368ae416159/clean/21057e51-bdfb-4ca4-8687-e5b354c27b58-collagen-peek.jpg" width="1500" height="1000"><figcaption class="cap">עמודים אמיתיים מתוך המדריך. 34 עמודים, קובץ PDF אחד.</figcaption></figure>
+  <div class="cards">
+  <div class="card"><b>3 צירים</b><span>מי הזוהר (ציר מח עצם), ציר רגלי עוף העדין והציר הזהוב מעצמות קלויות</span></div>
+  <div class="card"><b>חוקי הג'לי</b><span>ככה הציר שלך ירטוט כמו ג'לי במקרר</span></div>
+  <div class="card"><b>7 מתוקים מג'לטין</b><span>גומי תפוז ודבש, ג'לי רימון ותפוז, מרשמלו דבש וניל ועוד</span></div>
+  <div class="card"><b>3 בונוסים של מח עצם</b><span>סלאביק דינר, מח על טוסט ומח מוקצף מתוק</span></div>
+  <div class="card"><b>אתגר 21 ימים ולוח ריטואל</b><span>מסמנת כל כוס, שבוע אחרי שבוע</span></div>
+  <div class="card"><b>רשימת קניות</b><span>כולל מה בדיוק מבקשים מהקצב</span></div>
+  </div>
+  <a class="btn">אני רוצה את מהדורת הקולגן ב-69&nbsp;₪</a>
+</div></section>
+<section class="wrap">
+  <h2>ככה זה עובד</h2>
+  <div class="steps">
+  <div class="step"><i>1</i><b>מבשלת פעם אחת</b><span>אין לך 48 שעות? יש גרסה לסיר לחץ ולסיר בישול איטי.</span></div>
+  <div class="step"><i>2</i><b>מקפיאה בכוסות</b><span>בכוסות או בקוביות, ומחממת כוס אחת בכל פעם.</span></div>
+  <div class="step"><i>3</i><b>שותה עם לימון</b><span>כוס ציר חם, קורט מלח וסחיטת לימון, כדי שוויטמין C יהיה שם.</span></div>
+  </div>
+</section>
+<section class="alt"><div class="wrap">
+  <h2>כבר בתוך THE RITUAL?</h2>
+  <p>הריטואל דואג לפנים מבחוץ, 20 דקות בערב. מהדורת הקולגן היא החצי הפנימי שלו.</p>
+  <p>ואם עוד לא הצטרפת לריטואל, מהדורת הקולגן עומדת לגמרי בפני עצמה.</p>
+</div></section>
+<section class="wrap final">
+  <h2>הכוס הראשונה שלך מתחילה בסיר אחד.</h2>
+  <div class="pricebox">
+  <span class="badge">47% הנחה</span>
+  <div class="prices"><span class="new">69&nbsp;<small>₪</small></span><span class="old">129&nbsp;<small>₪</small></span></div>
+  <p class="pnote">עד היום המחיר הזה היה רק לנשים שהוסיפו אותה לריטואל. עכשיו גם לבד.</p>
+  <a class="btn">אני רוצה את מהדורת הקולגן ב-69&nbsp;₪</a>
+  <p class="micro">קוד ההנחה כבר ממולא בעמוד התשלום · תשלום מאובטח · המדריך נפתח מיד אחרי התשלום</p>
+</div>
+  <h3>שאלות קטנות לפני שמתחילות</h3>
+  <details><summary>צריך להיות בתוך THE RITUAL כדי לקנות?</summary></details>
+  <details><summary>איך אני מקבלת את המדריך?</summary></details>
+  <details><summary>איפה ההנחה?</summary></details>
+  <p class="fine">המהדורה היא השראה מהשגרה האישית שלי ולא ייעוץ רפואי או תזונתי. יש לך מצב רפואי, את בהריון או מניקה, או לוקחת תרופות? יש להתייעץ עם רופא לפני. אין הבטחה לתוצאה. המצרכים נקנים בנפרד.</p>
+</section>
+</main>
+</body>
+</html>
