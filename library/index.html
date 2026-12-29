@@ -1,112 +1,115 @@
-<!doctype html>
-<html lang="he" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6f1e9">
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>THE DIGITAL BEAUTY LIBRARY | RUTH RITUALS</title>
-<meta name="description" content="ספריית יופי דיגיטלית שלמה לריטואלים טבעיים, של רות עברי.">
-<meta property="og:title" content="ספריית היופי הדיגיטלית של רות עברי">
+<meta property="og:title" content="THE DIGITAL BEAUTY LIBRARY | רות עברי">
 <meta property="og:description" content="כל הריטואלים הטבעיים שלי, במקום אחד.">
-<meta property="og:image" content="https://ruthivry.github.io/ruth-rituals-guides/library/ruth.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&family=Gloock&display=swap">
+<meta property="og:image" content="https://ruthivry.github.io/ruth-rituals-guides/library/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500&family=Gloock&display=swap">
 <style>
-:root{
-  --cream:#f6f1e9; --paper:#fffdf9; --ink:#1d1a16; --soft:#5d554b;
-  --gold:#a8844a; --gold-soft:#d9c49c; --line:#e6dccb;
-  --he:"Heebo",system-ui,sans-serif; --en:"Gloock","Times New Roman",serif;
-}
-*{box-sizing:border-box}
-html,body{margin:0}
-body{background:var(--cream);color:var(--ink);font-family:var(--he);font-weight:400;line-height:1.55;-webkit-font-smoothing:antialiased}
-.wrap{max-width:480px;margin:0 auto;padding:0 0 40px}
-.hero{position:relative}
-.hero img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(to top,var(--cream),rgba(246,241,233,0))}
-.head{text-align:center;padding:0 24px;margin-top:-64px;position:relative;z-index:1}
-.brand{font-family:var(--en);letter-spacing:.32em;font-size:13px;color:var(--gold);direction:ltr}
-h1{font-weight:700;font-size:25px;line-height:1.25;margin:10px 0 6px}
-.en{font-family:var(--en);color:var(--gold);font-size:15px;letter-spacing:.13em;margin:2px 0 0;direction:ltr}
-.en2{font-family:var(--en);font-size:13px;letter-spacing:.08em;color:var(--soft);margin:4px 0 10px;direction:ltr}
-.sub{font-weight:300;font-size:17px;color:var(--soft);margin:0}
-.rule{width:44px;height:1px;background:var(--gold);margin:22px auto 6px}
-.list{padding:10px 18px 0;display:grid;gap:14px}
-.card{display:block;text-decoration:none;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px;text-align:center}
-.card .name{font-family:var(--en);font-size:25px;letter-spacing:.06em;direction:ltr;line-height:1.15}
-.card .tag{font-size:12px;letter-spacing:.18em;color:var(--gold);font-family:var(--en);direction:ltr;margin-top:4px}
-.card p{margin:10px 0 12px;font-size:16px;font-weight:300;color:var(--soft)}
-.price{font-size:20px;font-weight:700}
-.price{display:flex;justify-content:center;align-items:baseline;gap:10px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#2a211c}
+body{font-family:"Heebo",sans-serif;font-weight:300;color:#fff;max-width:480px;margin:0 auto;-webkit-font-smoothing:antialiased}
+.sec,.hero{position:relative;min-height:100svh;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;justify-content:flex-end;padding:0 16px 28px}
+.sec::before,.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,14,10,.38) 100%);pointer-events:none}
+.fit{background-size:var(--s,100%) auto!important;background-position:var(--x,50%) 0!important;background-color:#2b231e}
+.fit::before{background:linear-gradient(180deg,transparent 45%,#2b231e 62%)!important}
+.dark::before{background:linear-gradient(180deg,transparent 30%,rgba(20,14,10,.62) 100%)!important}
+.dark .glass{background:rgba(40,28,20,.22)}
+.ham{background-size:190% auto!important;background-position:78% 0!important;background-color:#5f6f78}
+.ham::before{background:linear-gradient(180deg,transparent 40%,#5f6f78 58%)!important}
+.t,.glass{text-shadow:0 1px 3px rgba(0,0,0,.55),0 0 16px rgba(0,0,0,.3)}
+.hero{background-image:url(hero.jpg);background-position:50% 20%;text-align:center;padding-bottom:46px}
+.hero>*{position:relative}
+.logo{position:absolute;top:24px;left:0;right:0;text-align:center;font-family:"Gloock",serif;font-size:20px;letter-spacing:.42em;padding-left:.42em;direction:ltr}
+h1{font-weight:400;font-size:29px;line-height:1.35}
+.en{font-family:"Gloock",serif;font-size:15px;letter-spacing:.2em;margin-top:12px;direction:ltr}
+.en2{font-family:"Gloock",serif;font-size:12.5px;letter-spacing:.12em;margin-top:6px;opacity:.9;direction:ltr}
+.sub{font-size:16px;margin-top:16px}
+.hint{font-size:12px;letter-spacing:.3em;margin-top:22px;opacity:.85}
+.glass{position:relative;display:block;text-decoration:none;color:#fff;padding:30px 22px 26px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.6);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);text-align:center}
+.name{font-family:"Gloock",serif;font-size:28px;letter-spacing:.12em;line-height:1.15;direction:ltr}
+.tag{font-family:"Gloock",serif;font-size:11.5px;letter-spacing:.32em;margin-top:8px;opacity:.9;direction:ltr}
+.line{width:40px;height:1px;background:rgba(255,255,255,.8);margin:16px auto}
+.glass p{font-weight:400;font-size:17px;line-height:1.7}
+.price{display:flex;justify-content:center;align-items:baseline;gap:12px;margin-top:16px}
 .price span{unicode-bidi:isolate;direction:rtl}
-.price .was{font-weight:300;font-size:15px;color:#9a9083;text-decoration:line-through}
-.btn{display:inline-block;margin-top:12px;padding:11px 30px;border-radius:999px;background:var(--ink);color:#fff;font-weight:500;font-size:15px}
-.card.main{border-color:var(--gold-soft);box-shadow:0 8px 28px rgba(168,132,74,.12)}
-.card.main .btn{background:var(--gold)}
-.foot{text-align:center;padding:30px 26px 0;font-size:12.5px;color:#8a8175;font-weight:300}
-.foot .ig{display:inline-block;margin-bottom:12px;color:var(--ink);text-decoration:none;font-family:var(--en);letter-spacing:.12em;font-size:14px;direction:ltr}
-</style>
-</head>
-<body>
-<main class="wrap">
-  <div class="hero"><img src="ruth.jpg" alt="רות עברי" width="1080" height="1350"></div>
+.now{font-weight:400;font-size:32px}
+.was{font-size:16px;text-decoration:line-through;opacity:.8}
+.btn{display:block;margin:18px auto 0;max-width:300px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.8);border-radius:40px;padding:14px 22px;font-size:17px;font-weight:500}
+.foot{font-size:12px;line-height:1.8;text-align:center;padding:26px 28px 40px;opacity:.9}
+.foot a{color:#fff;text-decoration:none;font-family:"Gloock",serif;letter-spacing:.16em;font-size:14px;direction:ltr;display:inline-block;margin-bottom:8px}
+.glass{background:rgba(255,250,244,.68)!important;color:#3b2a20!important;text-shadow:none!important;border-color:rgba(255,255,255,.9)!important}
+.glass p{font-weight:500!important;font-size:18px!important;color:#3b2a20!important}
+.glass .name,.glass h1,.glass .en,.glass .en2,.glass .sub,.glass .tag{color:#3b2a20!important;text-shadow:none!important}
+.glass .btn{background:#3b2a20!important;color:#fff!important;border-color:#3b2a20!important}
+.glass .line{background:#3b2a20}
+.glass .was{opacity:.6}
+.hcard h1{font-size:25px!important;white-space:nowrap}
+.hcard{padding:22px 16px;border-radius:22px;border:1px solid;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);margin-bottom:14px}
+.fit.rup{background-position:50% -75px!important}
+.wat{background-size:150% auto!important;background-position:75% 0!important;background-color:#6a5a50}
+.wat::before{background:linear-gradient(180deg,transparent 40%,#6a5a50 58%)!important}
+.fit{background-size:var(--s,100%) auto!important;background-position:var(--x,50%) 0!important;background-color:var(--f)!important}
+.fit::before{background:linear-gradient(180deg,transparent calc(100vw*var(--r) - 90px),var(--f) calc(100vw*var(--r)))!important}
+.hero.fit .hint{color:#3b2a20;opacity:.8;text-shadow:none}
+.hero.fit .logo{text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.land{justify-content:flex-start!important;padding-top:calc(100vw*var(--r) - 24px)!important;min-height:auto!important;padding-bottom:40px!important}
+.rt{justify-content:space-between!important}
+.rtt{position:relative;text-align:center;color:#3b2a20;padding-top:90px}
+.rtt .name{font-size:40px;text-shadow:none}
+.rtt .tag{font-size:13px;opacity:1}
+</style></head><body>
+<section class="hero t fit" style="--r:1.5000;--f:#ddd6ce">
+  <div class="logo">RUTH RITUALS</div>
+  <div class="glass hcard">
+  <h1>ספריית היופי הדיגיטלית שלי</h1>
+  <div class="en">THE DIGITAL BEAUTY LIBRARY</div>
+  <div class="en2">Natural Rituals by Ruth Ivry</div>
+  <div class="sub">כל הריטואלים הטבעיים שלי, במקום אחד</div>
+  </div>
+  <div class="hint">גללי למטה</div>
+</section>
 
-  <header class="head">
-    <div class="brand">RUTH RITUALS</div>
-    <h1>ספריית היופי הדיגיטלית שלי</h1>
-    <div class="en">THE DIGITAL BEAUTY LIBRARY</div>
-    <div class="en2">Natural Rituals by Ruth Ivry</div>
-    <p class="sub">כל הריטואלים הטבעיים שלי, במקום אחד</p>
-    <div class="rule"></div>
-  </header>
-
-  <section class="list">
-    <a class="card main" href="https://ruthrituals.carusela.com/landing/costa">
-      <div class="name">THE RITUAL</div>
-      <div class="tag">by Ruth Ivry</div>
-      <p>ריטואל חזק במיוחד לעור זכוכית וגמילה ממייקאפ, בדרך טבעית שיעלה לך את הביטחון העצמי ויאחד את מרקם העור</p>
-      <div class="price"><span class="now">217 ₪</span></div>
-      <span class="btn">לריטואל</span>
-    </a>
-
-    <a class="card" href="https://ruthrituals.carusela.com/landing/the-reset">
-      <div class="name">THE RESET</div>
-      <div class="tag">BEAUTY DETOX</div>
-      <p>הורדת נפיחות אחרי חופשות וזירוז מערכת העיכול, על ידי שייקים טבעיים וטיפים שיגרמו לך להתרוקן וחוקי ברזל שיגרמו לך להישאר חטובה.</p>
-      <div class="price"><span class="now">147 ₪</span><span class="was">197 ₪</span></div>
-      <span class="btn">לריסט</span>
-    </a>
-
-    <a class="card" href="https://ruthrituals.carusela.com/landing/winter-glow">
-      <div class="name">WINTER GLOW</div>
-      <div class="tag">DRINK YOUR SKINCARE</div>
-      <p>משקאות חמים שמזינים ומנקים את העור בחורף, כדי שתגיעי זוהרת לקיץ</p>
-      <div class="price"><span class="now">79 ₪</span><span class="was">149 ₪</span></div>
-      <span class="btn">למשקאות החורף</span>
-    </a>
-
-    <a class="card" href="https://ruthrituals.carusela.com/landing/hair-ritual">
-      <div class="name">THE HAIR RITUAL</div>
-      <div class="tag">90 DAYS</div>
-      <p>ריטואל הכתר - לעידוד צמיחת שיער מהירה וחזקה, לשיער שנושר או נשבר.</p>
-      <div class="price"><span class="now">79 ₪</span><span class="was">149 ₪</span></div>
-      <span class="btn">לריטואל השיער</span>
-    </a>
-
-    <a class="card" href="https://ruthrituals.carusela.com/landing/collagen">
-      <div class="name">COLLAGEN</div>
-      <div class="tag">EDITION</div>
-      <p>מהדורת קולגן לעור שנראה מתוח, שתומכת במעיים, והכי חשוב: מפוצצת באנרגיה</p>
-      <div class="price"><span class="now">69 ₪</span><span class="was">129 ₪</span></div>
-      <span class="btn">למהדורת הקולגן</span>
-    </a>
-  </section>
-
-  <footer class="foot">
-    <a class="ig" href="https://instagram.com/ruth_ivry">@ruth_ivry</a><br>
-    התכנים אינם מהווים ייעוץ רפואי. חובה לבצע בדיקת רגישות לפני השימוש.
-  </footer>
-</main>
-</body>
-</html>
+<section class="sec fit rt" style="background-image:url(ritual.jpg);--r:2.1641;--f:#b8b2aa">
+ <div class="rtt"><div class="name">THE RITUAL</div><div class="tag">BY RUTH IVRY</div></div>
+ <a class="glass" href="https://ruthrituals.carusela.com/landing/costa">
+  <p>ריטואל חזק במיוחד לעור זכוכית<br>וגמילה ממייקאפ, בדרך טבעית<br>שיעלה לך את הביטחון העצמי<br>ויאחד את מרקם העור</p>
+  <div class="price"><span class="now">217 ₪</span></div>
+  <span class="btn">אני רוצה את הריטואל</span>
+ </a>
+</section>
+<section class="sec fit rs" style="background-image:url(reset.jpg);--r:0.9998;--f:#f3dbd6;--s:150%;--x:75%">
+ <a class="glass" href="https://ruthrituals.carusela.com/landing/the-reset">
+  <div class="name">THE RESET</div><div class="tag">BEAUTY DETOX</div><div class="line"></div>
+  <p>הורדת נפיחות אחרי חופשות<br>זירוז מערכת העיכול<br>על ידי שייקים טבעיים וטיפים<br>שיגרמו לך להתרוקן<br>וחוקי ברזל שיגרמו לך להישאר חטובה</p>
+  <div class="price"><span class="now">147 ₪</span><span class="was">197 ₪</span></div>
+  <span class="btn">אני רוצה ריסט</span>
+ </a>
+</section>
+<section class="sec fit" style="background-image:url(glow.jpg);--r:1.15;--f:#c9b7a4;--s:115%;--x:50%">
+ <a class="glass" href="https://ruthrituals.carusela.com/landing/winter-glow">
+  <div class="name">WINTER GLOW!!!</div><div class="tag">DRINK YOUR SKINCARE</div><div class="line"></div>
+  <p>משקאות חמים<br>שמזינים ומנקים את העור בחורף<br>כדי שתגיעי זוהרת לקיץ</p>
+  <div class="price"><span class="now">79 ₪</span><span class="was">149 ₪</span></div>
+  <span class="btn">אני רוצה לזהור</span>
+ </a>
+</section>
+<section class="sec fit" style="background-image:url(hair.jpg);--r:1.3333;--f:#cabfb4">
+ <a class="glass" href="https://ruthrituals.carusela.com/landing/hair-ritual">
+  <div class="name">THE HAIR RITUAL</div><div class="tag">THE CROWN</div><div class="line"></div>
+  <p>ריטואל הכתר<br>לעידוד צמיחת שיער מהירה וחזקה<br>לשיער שנושר או נשבר</p>
+  <div class="price"><span class="now">79 ₪</span><span class="was">149 ₪</span></div>
+  <span class="btn">אני רוצה את ריטואל השיער</span>
+ </a>
+</section>
+<section class="sec fit" style="background-image:url(col.jpg);--r:1.3333;--f:#c4b9ad">
+ <a class="glass" href="https://ruthrituals.carusela.com/landing/collagen">
+  <div class="name">COLLAGEN</div><div class="tag">EDITION</div><div class="line"></div>
+  <p>מהדורת קולגן לעור שנראה מתוח<br>שתומכת במעיים<br>והכי חשוב: מפוצצת באנרגיה</p>
+  <div class="price"><span class="now">69 ₪</span><span class="was">129 ₪</span></div>
+  <span class="btn">אני רוצה את הקולגן</span>
+ </a>
+</section>
+<footer class="foot t"><a href="https://instagram.com/ruth_ivry">@ruth_ivry</a><br>התכנים אינם מהווים ייעוץ רפואי. חובה לבצע בדיקת רגישות לפני השימוש.</footer>
+</body></html>
