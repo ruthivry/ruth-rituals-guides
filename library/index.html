@@ -8,9 +8,10 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500&family=Gloock&display=swap">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{background:#2a211c}
+:root{--w:min(100vw,480px)}
+html{background:#e9e1d6}
 body{font-family:"Heebo",sans-serif;font-weight:300;color:#fff;max-width:480px;margin:0 auto;-webkit-font-smoothing:antialiased}
-.sec,.hero{position:relative;min-height:100svh;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;justify-content:flex-end;padding:0 16px 28px}
+.sec,.hero{position:relative;min-height:calc(var(--w)*2.1641);background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;justify-content:flex-end;padding:0 16px 28px}
 .sec::before,.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,14,10,.38) 100%);pointer-events:none}
 .fit{background-size:var(--s,100%) auto!important;background-position:var(--x,50%) 0!important;background-color:#2b231e}
 .fit::before{background:linear-gradient(180deg,transparent 45%,#2b231e 62%)!important}
@@ -51,14 +52,16 @@ h1{font-weight:400;font-size:29px;line-height:1.35}
 .wat{background-size:150% auto!important;background-position:75% 0!important;background-color:#6a5a50}
 .wat::before{background:linear-gradient(180deg,transparent 40%,#6a5a50 58%)!important}
 .fit{background-size:var(--s,100%) auto!important;background-position:var(--x,50%) 0!important;background-color:var(--f)!important}
-.fit::before{background:linear-gradient(180deg,transparent calc(100vw*var(--r) - 90px),var(--f) calc(100vw*var(--r)))!important}
+.fit::before{background:linear-gradient(180deg,transparent calc(var(--w)*var(--r) - 90px),var(--f) calc(var(--w)*var(--r)))!important}
 .hero.fit .hint{color:#3b2a20;opacity:.8;text-shadow:none}
 .hero.fit .logo{text-shadow:0 1px 6px rgba(0,0,0,.45)}
-.land{justify-content:flex-start!important;padding-top:calc(100vw*var(--r) - 24px)!important;min-height:auto!important;padding-bottom:40px!important}
-.rt{justify-content:space-between!important}
-.rtt{position:relative;text-align:center;color:#3b2a20;padding-top:90px}
+.land{justify-content:flex-start!important;padding-top:calc(var(--w)*var(--r) - 24px)!important;min-height:auto!important;padding-bottom:40px!important}
+.rt{justify-content:flex-start!important;padding-top:calc(var(--w)*1.335)!important}
+.rtt{position:absolute;left:0;right:0;top:calc(var(--w)*0.23);text-align:center;color:#3b2a20}
 .rtt .name{font-size:40px;text-shadow:none}
 .rtt .tag{font-size:13px;opacity:1}
+.foot{color:#3b2a20!important;text-shadow:none!important;background:#e9e1d6}
+.foot a{color:#3b2a20!important}
 </style></head><body>
 <section class="hero t fit" style="--r:1.5000;--f:#ddd6ce">
   <div class="logo">RUTH RITUALS</div>
@@ -111,5 +114,5 @@ h1{font-weight:400;font-size:29px;line-height:1.35}
   <span class="btn">אני רוצה את הקולגן</span>
  </a>
 </section>
-<footer class="foot t"><a href="https://instagram.com/ruth_ivry">@ruth_ivry</a><br>התכנים אינם מהווים ייעוץ רפואי. חובה לבצע בדיקת רגישות לפני השימוש.</footer>
+<footer class="foot"><a href="https://instagram.com/ruth_ivry">@ruth_ivry</a><br>התכנים אינם מהווים ייעוץ רפואי. חובה לבצע בדיקת רגישות לפני השימוש.</footer>
 </body></html>
