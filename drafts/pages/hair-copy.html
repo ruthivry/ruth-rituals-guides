@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>@font-face{font-family:'Heebo';font-style:normal;font-weight:300 800;font-display:swap;src:url(https://ruth-the-ritual.vercel.app/assets/fonts/heebo-hebrew.woff2) format('woff2');unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:300 800;font-display:swap;src:url(https://ruth-the-ritual.vercel.app/assets/fonts/heebo-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:300 800;font-display:swap;src:url(https://ruth-the-ritual.vercel.app/assets/fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--ink:#2A211C;--ink2:#5B4A40;--cream:#FBF6F1;--blush:#F7E7E4;--rose:#F4C9C4;--wine:#8C2F39;--sans:"Heebo","Montserrat",Arial,sans-serif;--lat:"Montserrat","Heebo",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--cream);-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);text-align:center;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:500px;margin:0 auto;padding-left:22px;padding-right:22px}
+header.wrap{padding-bottom:4px}
+.brand{font-family:var(--lat);font-weight:600;font-size:12px;letter-spacing:.22em;color:var(--ink2);padding:20px 0 0}
+.hook{font-size:16px;font-weight:600;margin:18px auto 6px;display:inline-block;background:var(--blush);border-radius:999px;padding:6px 16px}
+.kicker{font-family:var(--lat);font-weight:700;font-size:14px;letter-spacing:.14em;color:var(--wine);margin-top:10px}
+h1{font-size:31px;line-height:1.2;font-weight:800;margin:8px 0 12px}
+.sub{font-size:18px;color:var(--ink2);margin:0 0 4px}
+.hero-img{width:100%;border-radius:20px;margin:20px 0 0;object-fit:cover}
+.pricebox{background:#fff;border-radius:22px;padding:20px 18px 18px;margin:-30px 8px 0;position:relative;box-shadow:0 12px 32px rgba(42,33,28,.12)}
+.badge{display:inline-block;background:var(--wine);color:#fff;font-weight:700;font-size:15px;border-radius:999px;padding:4px 14px}
+.prices{display:flex;justify-content:center;align-items:baseline;gap:16px;margin:8px 0 2px;direction:rtl}
+.old{font-size:23px;color:#86766D;text-decoration:line-through;text-decoration-thickness:2px}
+.new{font-size:48px;line-height:1.1;font-weight:800}
+.new small,.old small{font-size:.62em;font-weight:700}
+.final .pricebox{margin:6px 0 0}
+.pnote{font-size:15px;color:var(--ink2)}
+.btn{display:block;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:700;font-size:19px;line-height:1.35;border-radius:999px;padding:17px 18px;margin:18px 0 10px;box-shadow:0 8px 20px rgba(42,33,28,.18)}
+.micro{font-size:14px;color:var(--ink2)}
+section{padding:46px 0}
+section.alt{background:var(--blush)}
+h2{font-size:26px;line-height:1.25;font-weight:800;margin:0 0 16px}
+h3{font-size:19px;font-weight:800;margin:22px 0 8px}
+p{font-size:17px;margin:0 0 12px}
+.quote{font-size:21px;font-weight:700;line-height:1.4;margin:22px 0 14px}
+.sig{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:6px}
+.sig img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.sig b{font-size:16px}
+.cards{margin:20px 0 6px}
+.card{background:#fff;border-radius:16px;padding:14px 16px;margin:10px 0}
+.card b{display:block;font-size:17px;line-height:1.4}
+.card span{display:block;font-size:15px;color:var(--ink2);margin-top:2px}
+.peek{margin:20px -10px 6px}
+.peek img{width:100%;border-radius:14px}
+.cap{font-size:14px;color:var(--ink2);margin-top:8px}
+.steps{margin:18px 0 0}
+.step{background:#fff;border-radius:16px;padding:16px;margin:10px 0}
+.step i{font-style:normal;display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--rose);align-items:center;justify-content:center;font-weight:800;font-size:16px;margin-bottom:6px}
+.step b{display:block;font-size:18px}
+.step span{display:block;font-size:15px;color:var(--ink2)}
+.note{background:#fff;border-radius:16px;padding:16px;margin:18px 0 0}
+.note p{font-size:16px;margin:0}
+details{background:#fff;border-radius:14px;margin:10px 0;padding:15px 16px;text-align:right}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:left;font-weight:800;color:var(--wine)}
+.fine{font-size:13px;color:var(--ink2);line-height:1.6;margin:22px 0 0}
+.foot{font-size:13px;color:var(--ink2);padding:22px 0 30px}
+</style>
+</head>
+<body>
+<main>
+<header class="wrap">
+  <p class="brand">RUTH RITUALS · BY RUTH IVRY</p>
+  <p class="hook">פתחתי לך את זה גם בלי הריטואל</p>
+  <p class="kicker">THE HAIR RITUAL</p>
+  <h1>הריטואל שלי לשיער ל-90 יום: 4 דברים קטנים כל יום, מבפנים ומבחוץ</h1>
+  <p class="sub">הזהב השחור, ספריי רוזמרין ועיסוי לקרקפת, מסכה אחת בשבוע, וחטיף ומשקה לכל שבוע.</p>
+  <img class="hero-img" src="https://peorbpptvblmvteekaik.supabase.co/storage/v1/object/public/cms-images/mcp/08ca18b5-fa67-44dc-bb2c-2368ae416159/clean/481fbc15-7825-470a-914e-e57baa56800b-hair-ritual-wide.jpg" width="1280" height="720">
+  <div class="pricebox">
+  <span class="badge">47% הנחה</span>
+  <div class="prices"><span class="new">79&nbsp;<small>₪</small></span><span class="old">149&nbsp;<small>₪</small></span></div>
+  <p class="pnote">עד היום המחיר הזה היה רק לנשים שהוסיפו אותו לריטואל. עכשיו גם לבד.</p>
+  <a class="btn">אני רוצה את ריטואל השיער ב-79&nbsp;₪</a>
+  <p class="micro">קוד ההנחה כבר ממולא בעמוד התשלום · תשלום מאובטח · המדריך נפתח מיד אחרי התשלום</p>
+</div>
+</header>
+<section class="wrap">
+  <h2>איך הכול התחיל</h2>
+  <p>במשך שנים חמצנתי את השיער. אבל אני שוחה כל יום בבריכה עם כלור, ובערבים נכנסת לסאונה.</p>
+  <p>כל זה ביחד גרם לשיער שלי להישבר ולנשור. גזרתי אותו שוב ושוב, שמתי תוספות וניסיתי להציל אותו.</p>
+  <p>אז בניתי לעצמי ריטואל. מבפנים, במה שאני אוכלת ושותה. ומבחוץ, במסכות, במי רוזמרין ובעיסוי.</p>
+  <div class="note"><p><b>בלי סיפורים:</b> שיער גדל בערך סנטימטר אחד בחודש. לכן זה ריטואל של 90 יום ולא של שבוע, וכל גוף מגיב אחרת. זה הסיפור שלי, לא הבטחה לתוצאה.</p></div>
+  <p class="quote">"הריטואל הזה לא דורש הרבה זמן. הוא פשוט שגרה."</p>
+  <div class="sig"><img src="https://ruth-the-ritual.vercel.app/assets/img/ruth-morning-v2.webp" width="56" height="56"><b>רות עברי</b></div>
+</section>
+<section class="alt"><div class="wrap">
+  <h2>מה מחכה לך בפנים</h2>
+  <figure class="peek"><img src="https://peorbpptvblmvteekaik.supabase.co/storage/v1/object/public/cms-images/mcp/08ca18b5-fa67-44dc-bb2c-2368ae416159/clean/7535060d-ec9d-495a-a74b-c4581f7c2818-hair-peek.jpg.light.webp" width="1500" height="1000"><figcaption class="cap">עמודים אמיתיים מתוך המדריך. 91 עמודים, קובץ PDF אחד שאפשר למלא בטלפון.</figcaption></figure>
+  <div class="cards">
+  <div class="card"><b>הזהב השחור שלי</b><span>קצח, שומשום שחור ודבש. 2 כפיות ביום</span></div>
+  <div class="card"><b>ספריי רוזמרין יומי</b><span>גם גרסה עם ציפורן, ועיסוי קרקפת של 4-5 דקות בערב</span></div>
+  <div class="card"><b>4 מסכות, אחת בשבוע</b><span>כולל טיפול הקרטין הביתי שלי</span></div>
+  <div class="card"><b>12 חטיפים ו-12 משקאות</b><span>אחד לכל שבוע, עם ברזל, אבץ ונחושת</span></div>
+  <div class="card"><b>בונוס</b><span>5 מתוקים לשיער ואבקת אגוזים וזרעים לחלב חם</span></div>
+  <div class="card"><b>לוח 12 שבועות ויומן 90 יום</b><span>ורשימת קניות לכל שבוע</span></div>
+  </div>
+  <a class="btn">אני רוצה את ריטואל השיער ב-79&nbsp;₪</a>
+</div></section>
+<section class="wrap">
+  <h2>הריטואל היומי שלי</h2>
+  <div class="steps">
+  <div class="step"><i>1</i><b>בבוקר</b><span>כפית זהב שחור עם הקפה, או מרוחה על פרוסה.</span></div>
+  <div class="step"><i>2</i><b>בערב</b><span>עוד כפית, ספריי רוזמרין על הקרקפת ועיסוי של 4-5 דקות.</span></div>
+  <div class="step"><i>3</i><b>פעם בשבוע</b><span>מסכה אחת על כל השיער, וחטיף ומשקה חדשים לשבוע.</span></div>
+  </div>
+</section>
+<section class="alt"><div class="wrap">
+  <h2>כבר בתוך THE RITUAL?</h2>
+  <p>הפנים מקבלות 20 דקות בערב. השיער מקבל 4 דברים קטנים ביום.</p>
+  <p>ואם עוד לא הצטרפת לריטואל, ריטואל השיער עומד לגמרי בפני עצמו.</p>
+</div></section>
+<section class="wrap final">
+  <h2>90 יום מתחילים בכפית אחת.</h2>
+  <div class="pricebox">
+  <span class="badge">47% הנחה</span>
+  <div class="prices"><span class="new">79&nbsp;<small>₪</small></span><span class="old">149&nbsp;<small>₪</small></span></div>
+  <p class="pnote">עד היום המחיר הזה היה רק לנשים שהוסיפו אותו לריטואל. עכשיו גם לבד.</p>
+  <a class="btn">אני רוצה את ריטואל השיער ב-79&nbsp;₪</a>
+  <p class="micro">קוד ההנחה כבר ממולא בעמוד התשלום · תשלום מאובטח · המדריך נפתח מיד אחרי התשלום</p>
+</div>
+  <h3>שאלות קטנות לפני שמתחילות</h3>
+  <details><summary>צריך להיות בתוך THE RITUAL כדי לקנות?</summary></details>
+  <details><summary>איך אני מקבלת את המדריך?</summary></details>
+  <details><summary>איפה ההנחה?</summary></details>
+  <p class="fine">הריטואל מבוסס על השגרה האישית שלי ואינו ייעוץ רפואי. חובה לבצע בדיקת רגישות לפני כל מסכה וכל ספריי חדש. בהריון, בהנקה, בנטילת תרופות או במצב רפואי, יש להתייעץ עם רופא. המצרכים נקנים בנפרד.</p>
+</section>
+</main>
+</body>
+</html>
